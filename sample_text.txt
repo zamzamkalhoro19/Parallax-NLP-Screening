@@ -1,0 +1,8 @@
+Natural Language Processing (NLP) is a field of Artificial Intelligence.
+It helps computers understand, interpret, and generate human language.
+
+Python is one of the most popular programming languages for NLP.
+Python provides many useful libraries for text processing and analysis.
+
+Text processing involves cleaning text, tokenizing words, and analyzing word frequencies.
+NLP applications include chatbots, translation, sentiment analysis, and search engines.
